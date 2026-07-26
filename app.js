@@ -185,16 +185,17 @@ const fizz = []
 const buzz = []
 const fizzbuzz = []
 for (let i = 0; i < nums.length; i++) {
-   if (nums[i] % 3 === 0 && nums[i] / 3) {
-      fizz.push(nums[i])
-   }
-   if (nums[i] % 5 === 0 && nums[i] / 5) {
-      buzz.push(nums[i])
-   }
    if (nums[i] % 3 === 0 && nums[i] / 3 && nums[i] % 5 === 0 && nums[i] / 5) {
       fizzbuzz.push(nums[i])
    }
+   else if (nums[i] % 5 === 0 && nums[i] / 5) {
+      buzz.push(nums[i])
+   }
+      else if (nums[i] % 3 === 0 && nums[i] / 3) {
+      fizz.push(nums[i])
+   }
 }
+
 console.log('Exercise 12 Results:');
 console.log('  fizz:', fizz);
 console.log('  buzz:', buzz);
